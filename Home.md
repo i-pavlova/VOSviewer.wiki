@@ -4,4 +4,4 @@ This is a repository devoted to projects with VOSviewer bibliometric network ana
 
 ## OpenAlex and VOSviewer:
 
-1. [Class with VOSviewer](https://github.com/i-pavlova/VOSviewer/wiki/Class-with-VOSviewer)
+1. [Seminar with OpenAlex and VOSviewer](https://github.com/i-pavlova/VOSviewer/wiki/Seminar-with-OpenAlex-and-VOSviewer)
