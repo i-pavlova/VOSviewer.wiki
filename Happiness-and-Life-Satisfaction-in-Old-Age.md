@@ -52,6 +52,7 @@
 
 **Список публикаций в сети прямого цитирования "Счастье в старшем возрасте" (в хронологическом порядке):**
 1. _**1995**_ - Myers, D. G., & Diener, E. (1995). Who is happy? Psychological science, 6(1), 10-19.
+2. _**1999**_ - Lyubomirsky, S., & Lepper, H. S. (1999). A measure of subjective happiness: Preliminary reliability and construct validation. Social indicators research, 46(2), 137-155.
 
 ### Историограф для набора набора данных "Удовлетворенность жизнью в старшем возрасте"
 
