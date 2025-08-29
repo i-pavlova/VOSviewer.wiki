@@ -8,4 +8,4 @@ This is a repository devoted to projects with VOSviewer bibliometric network ana
 
 ## Bibliometric Network Analysis of Happiness in Old Age
 
-2. [](https://github.com/i-pavlova/VOSviewer/wiki/Happiness-and-Life-Satisfaction-in-Old-Age)
+2. [Happiness and Life Satisfaction in Old Age](https://github.com/i-pavlova/VOSviewer/wiki/Happiness-and-Life-Satisfaction-in-Old-Age)
