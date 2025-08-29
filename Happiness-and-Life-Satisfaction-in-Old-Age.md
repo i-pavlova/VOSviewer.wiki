@@ -51,8 +51,24 @@
 <img width="655" height="374" alt="image" src="https://github.com/user-attachments/assets/dc045170-90dc-42e3-8322-3092d374276d" />
 
 **Список публикаций в сети прямого цитирования "Счастье в старшем возрасте" (в хронологическом порядке):**
+
 1. _**1995**_ - Myers, D. G., & Diener, E. (1995). Who is happy? Psychological science, 6(1), 10-19.
 2. _**1999**_ - Lyubomirsky, S., & Lepper, H. S. (1999). A measure of subjective happiness: Preliminary reliability and construct validation. Social indicators research, 46(2), 137-155.
+3. _**2000**_ - Kunzmann, U., Little, T. D., & Smith, J. (2000). Is age-related stability of subjective well-being a paradox? Cross-sectional and longitudinal evidence from the Berlin Aging Study. Psychology and aging, 15(3), 511.
+4. _**2001**_ - Pinquart, M., & Sörensen, S. (2000). Influences of socioeconomic status, social network, and competence on subjective well-being in later life: a meta-analysis. Psychology and aging, 15(2), 187.
+5. _**2003**_ - Mather M., & Carstensen, L. (2003). Aging and Attentional Biases for Emotional Faces. Psychological Science.
+6. _**2005**_ - Kohler, H. P., Behrman, J. R., & Skytthe, A. (2005). Partner+ children= happiness? The effects of partnerships and fertility on well‐being. Population and development review, 31(3), 407-445.
+7. _**2005**_ - Mroczek, D. K., & Spiro III, A. (2005). Change in life satisfaction during adulthood: findings from the veterans affairs normative aging study. Journal of personality and social psychology, 88(1), 189.
+8. _**2006**_ - Bishop, A. J., Martin, P., & Poon, L. (2006). Happiness and congruence in older adulthood: A structural model of life satisfaction. Aging and Mental Health, 10(5), 445-453.
+9. _**2008**_ - Orgeta, V., & Phillips, L. H. (2008). Effects of age and emotional intensity on the recognition of facial emotion. Experimental Aging Research, 34(1), 63-79.
+10. _**2009**_ - Steger, M. F., Oishi, S., & Kashdan, T. B. (2009). Meaning in life across the life span: Levels and correlates of meaning in life from emerging adulthood to older adulthood. The journal of positive psychology, 4(1), 43-52.
+11. _**2009**_ - Angner, E., Ray, M. N., Saag, K. G., & Allison, J. J. (2009). Health and happiness among older adults: a community-based study. Journal of health psychology, 14(4), 503-512.
+12. _**2010**_ - Baird, B. M., Lucas, R. E., & Donnellan, M. B. (2010). Life satisfaction across the lifespan: Findings from two nationally representative panel studies. Social indicators research, 99(2), 183-203.
+13. _**2010**_ - Gwozdz, W., & Sousa-Poza, A. (2010). Ageing, health and life satisfaction of the oldest old: An analysis for Germany. Social Indicators Research, 97(3), 397-417.
+14. _**2010**_ - George, L. K. (2010). Still happy after all these years: Research frontiers on subjective well-being in later life. Journals of Gerontology Series B: Psychological Sciences and Social Sciences, 65(3), 331-339.
+15. _**2011**_ - Piqueras, J. A., Kuhne, W., Vera-Villarroel, P., Van Straten, A., & Cuijpers, P. (2011). Happiness and health behaviours in Chilean college students: a cross-sectional survey. BMC public health, 11(1), 443.
+16. _**2012**_ - Chyi, H., & Mao, S. (2012). The determinants of happiness of China’s elderly population. Journal of Happiness Studies, 13(1), 167-185.
+17. _**2018**_ - Luchesi, B. M., de Oliveira, N. A., de Morais, D., de Paula Pessoa, R. M., Pavarini, S. C. I., & Chagas, M. H. N. (2018). Factors associated with happiness in the elderly persons living in the community. Archives of gerontology and geriatrics, 74, 83-87.
 
 ### Историограф для набора набора данных "Удовлетворенность жизнью в старшем возрасте"
 
@@ -64,3 +80,18 @@
 Рисунок 4. Историограф для набора данных "Удовлетворенность жизнью в старшем возрасте" (Biblioshiny)
 
 <img width="580" height="281" alt="image" src="https://github.com/user-attachments/assets/11f3e2cd-c3ed-42d8-a2fa-6e5e7395a6fa" />
+
+**Список публикаций в сети прямого цитирования "Удовлетворенность жизнью в старшем возрасте" (в хронологическом порядке):**
+
+1. _**1992**_ - Carstensen, L. L. (1992). Social and emotional patterns in adulthood: support for socioemotional selectivity theory. Psychology and aging, 7(3), 331.
+2. _**1995**_ - Myers, D. G., & Diener, E. (1995). Who is happy? Psychological science, 6(1), 10-19.
+3. _**2000**_ - Pinquart, M., & Sörensen, S. (2000). Influences of socioeconomic status, social network, and competence on subjective well-being in later life: a meta-analysis. Psychology and aging, 15(2), 187.
+4. _**2001**_ - Pinquart, M., & Sörensen, S. (2001). Gender differences in self-concept and psychological well-being in old age: A meta-analysis. The Journals of Gerontology Series B: Psychological sciences and social sciences, 56(4), P195-P213.
+5. _**2003**_ - Menec, V. H. (2003). The relation between everyday activities and successful aging: A 6-year longitudinal study. The Journals of Gerontology Series B: Psychological Sciences and Social Sciences, 58(2), S74-S82.
+6. _**2005**_ - Mroczek, D. K., & Spiro III, A. (2005). Change in life satisfaction during adulthood: findings from the veterans affairs normative aging study. Journal of personality and social psychology, 88(1), 189.
+7. _**2006**_ - Berg, A. I., Hassing, L. B., McClearn, G. E., & Johansson, B. (2006). What matters for life satisfaction in the oldest-old?. Aging and Mental Health, 10(3), 257-264.
+8. _**2008**_ - Gerstorf, D., Ram, N., Estabrook, R., Schupp, J., Wagner, G. G., & Lindenberger, U. (2008). Life satisfaction shows terminal decline in old age: longitudinal evidence from the German Socio-Economic Panel Study (SOEP). Developmental psychology, 44(4), 1148.
+9. _**2008**_ - Gerstorf, D., Ram, N., Röcke, C., Lindenberger, U., & Smith, J. (2008). Decline in life satisfaction in old age: longitudinal evidence for links to distance-to-death. Psychology and aging, 23(1), 154.
+10. _**2010**_ - Baird, B. M., Lucas, R. E., & Donnellan, M. B. (2010). Life satisfaction across the lifespan: Findings from two nationally representative panel studies. Social indicators research, 99(2), 183-203.
+11. _**2010**_ - George, L. K. (2010). Still happy after all these years: Research frontiers on subjective well-being in later life. Journals of Gerontology Series B: Psychological Sciences and Social Sciences, 65(3), 331-339.
+12. _**2011**_ - Adams, K. B., Leibbrandt, S., & Moon, H. (2011). A critical review of the literature on social and leisure activity and wellbeing in later life. Ageing & Society, 31(4), 683-712.
